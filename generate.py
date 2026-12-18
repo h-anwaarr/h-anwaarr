@@ -16,9 +16,9 @@ INFO = [
     ("Contact",  "anwarspo2008@gmail.com"),
 ]
 STACK = [
-    "PHP · MySQL · C · C# · Java",
-    "HTML · CSS · JS · Git · GitHub",
-    "raylib · CMake · Android Studio · .NET",
+    "PHP · MySQL · C  · Java",
+    "HTML · CSS  · Git · GitHub",
+    "raylib · CMake",
 ]
 OUT_FILE = "assets/profile.svg"
 GREEN, BRIGHT, WHITE, DIM = "#ffffff", "#ffffff", "#e6e6e6", "#777777"   # black & white theme
